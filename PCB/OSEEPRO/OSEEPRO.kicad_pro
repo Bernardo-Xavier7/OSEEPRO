@@ -259,7 +259,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|292100|762000|237cda50-5d30-42df-87d8-3c124579be75|00000000-0000-0000-0000-000000000000|/5963f475-7f70-4482-9734-331d34890960|/5963f475-7f70-4482-9734-331d34890960|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|622300|355600|dacdcc37-471d-463c-b0d6-41892a989b9b|00000000-0000-0000-0000-000000000000|/5963f475-7f70-4482-9734-331d34890960|/5963f475-7f70-4482-9734-331d34890960|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -455,7 +464,7 @@
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -603,14 +612,26 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Referência"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -661,7 +682,7 @@
         "uuid": "5963f475-7f70-4482-9734-331d34890960"
       }
     ],
-    "used_designators": "#PWR1-10,C1-2,J1-2,R1-3,SW1,U1-2,Y1",
+    "used_designators": "#PWR1-20,C1-7,J1-2,R1-3,SW1,U1-2,Y1",
     "variants": []
   },
   "sheets": [
